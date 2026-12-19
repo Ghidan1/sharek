@@ -174,7 +174,7 @@ private fun HomeScreen(vm: SharekViewModel) {
             Text(vm.t("جهازك", "Your device"), color = Muted, fontSize = 13.sp)
             if (editingName) {
                 OutlinedTextField(nameDraft, { nameDraft = it }, Modifier.fillMaxWidth(), singleLine = true)
-                Button(onClick = { vm.setDeviceName(nameDraft); editingName = false }) {
+                Button(onClick = { vm.updateDeviceName(nameDraft); editingName = false }) {
                     Text(vm.t("حفظ", "Save"))
                 }
             } else {
@@ -387,7 +387,7 @@ private fun HostScreen(vm: SharekViewModel, mode: HostMode) {
         InfoCard {
             Text(vm.t("نص أو لينك للجهاز التاني", "Text or link for the other device"), fontWeight = FontWeight.Bold)
             OutlinedTextField(textDraft, { textDraft = it }, Modifier.fillMaxWidth(), minLines = 2)
-            Button(onClick = { vm.setOutgoingText(textDraft) }) {
+            Button(onClick = { vm.updateOutgoingText(textDraft) }) {
                 Text(vm.t("اعرضه على صفحة الجهاز التاني", "Show it on the other device"))
             }
         }
@@ -563,7 +563,7 @@ private fun HelpScreen(vm: SharekViewModel) {
         InfoCard {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(vm.t("العربية", "Arabic"), Modifier.weight(1f), fontWeight = FontWeight.Bold)
-                Switch(checked = vm.arabic, onCheckedChange = { vm.setArabic(it) })
+                Switch(checked = vm.arabic, onCheckedChange = { vm.updateArabic(it) })
             }
             Text(
                 vm.t("English / عربي — الواجهة بتتقلب مع اللغة.", "Arabic / English — layout flips with language."),

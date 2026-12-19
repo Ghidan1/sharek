@@ -91,12 +91,12 @@ class SharekViewModel(app: Application) : AndroidViewModel(app) {
         return "جهاز $model"
     }
 
-    fun setArabic(value: Boolean) {
+    fun updateArabic(value: Boolean) {
         arabic = value
         prefs.edit().putBoolean("arabic", value).apply()
     }
 
-    fun setDeviceName(name: String) {
+    fun updateDeviceName(name: String) {
         deviceName = name.ifBlank { defaultDeviceName() }
         prefs.edit().putString("device_name", deviceName).apply()
         server?.deviceName = deviceName
@@ -151,7 +151,7 @@ class SharekViewModel(app: Application) : AndroidViewModel(app) {
         server?.offeredFiles = offeredFiles()
     }
 
-    fun setOutgoingText(text: String) {
+    fun updateOutgoingText(text: String) {
         outgoingText = text
         server?.outgoingText = text
     }
