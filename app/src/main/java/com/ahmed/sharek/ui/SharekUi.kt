@@ -337,11 +337,13 @@ private fun HostScreen(vm: SharekViewModel, mode: HostMode) {
             )
             val bmp = remember(url) { qrBitmap(url) }
             if (bmp != null) {
-                Image(
-                    bmp.asImageBitmap(), contentDescription = "QR",
-                    modifier = Modifier.size(260.dp).align(Alignment.CenterHorizontally)
-                        .clip(RoundedCornerShape(12.dp)).background(Color.White).padding(10.dp),
-                )
+                Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                    Image(
+                        bmp.asImageBitmap(), contentDescription = "QR",
+                        modifier = Modifier.size(260.dp)
+                            .clip(RoundedCornerShape(12.dp)).background(Color.White).padding(10.dp),
+                    )
+                }
             }
             Text(url, fontSize = 14.sp)
             Text("${vm.t("كود الجلسة", "Session code")}: ${vm.hostCode}", color = Muted, fontSize = 13.sp)
