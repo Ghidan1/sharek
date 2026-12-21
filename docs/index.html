@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شارِك — مشاركة ملفات من موبايل لموبايل ولابتوب من غير إنترنت</title>
+<meta name="description" content="مشاركة ملفات من موبايل لموبايل ولابتوب من غير إنترنت. تطبيق مجاني من أحمد غيضان.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="شارِك — مشاركة ملفات من موبايل لموبايل ولابتوب من غير إنترنت">
+<meta property="og:description" content="مشاركة ملفات من موبايل لموبايل ولابتوب من غير إنترنت. تطبيق مجاني خفيف وبياناتك على موبايلك.">
+<meta property="og:url" content="https://ghidan1.github.io/sharek/">
+<meta property="og:image" content="https://ghidan1.github.io/sharek/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ghidan1.github.io/sharek/og.jpg">
+<link rel="icon" href="icon.png">
+<style>
+:root{--c:#7c3aed;--c2:#a855f7;--soft:#f0e7fd;--ink:#17352a;--muted:#637a6e}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:radial-gradient(800px 420px at 85% -5%,var(--soft),transparent),#f4f8f5;line-height:1.75}
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:44px 20px 40px;background:linear-gradient(135deg,var(--c),var(--c2));background-size:200% 200%;animation:shift 12s ease-in-out infinite alternate}
+@keyframes shift{from{background-position:0 50%}to{background-position:100% 50%}}
+.blob{position:absolute;border-radius:50%;background:rgba(255,255,255,.14);animation:floaty 8s ease-in-out infinite}
+.b1{width:230px;height:230px;top:-80px;inset-inline-start:3%}.b2{width:150px;height:150px;bottom:-55px;inset-inline-end:7%;animation-delay:-3s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px) scale(1.06)}}
+.topbar{position:relative;display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto 18px}
+.topbar a,.lang{color:#fff;text-decoration:none;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 16px;font-size:15px;font-weight:700;cursor:pointer}
+header img{position:relative;width:118px;height:118px;border-radius:32px;box-shadow:0 24px 48px rgba(0,0,0,.32);animation:bob 3.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(2deg)}}
+h1{position:relative;margin:16px 0 4px;font-size:clamp(38px,7vw,58px);line-height:1.25}
+header p{position:relative;margin:0 auto;max-width:640px;font-size:19px;opacity:.97}
+.dl{position:relative;display:inline-block;margin-top:24px;background:#fff;color:var(--c);font-weight:900;font-size:19px;text-decoration:none;border-radius:999px;padding:14px 40px;box-shadow:0 16px 34px rgba(0,0,0,.28);transition:transform .25s}
+.dl:hover{transform:translateY(-3px) scale(1.03)}
+main{max-width:980px;margin:0 auto;padding:26px 16px 8px}
+.carousel{position:relative;overflow:hidden;border-radius:28px}
+.track{display:flex;transition:transform .65s cubic-bezier(.25,.9,.3,1)}
+.slide{min-width:100%;padding:6px}
+.card{background:#fff;border:1px solid var(--soft);border-radius:26px;padding:34px 28px;text-align:center;box-shadow:0 14px 32px rgba(0,0,0,.08);min-height:210px}
+.card h2{margin:0 0 10px;color:var(--c);font-size:29px}.card p{margin:0;color:#42564d;font-size:18px;max-width:620px;margin-inline:auto}
+.dots{display:flex;justify-content:center;gap:8px;margin:14px 0 4px}.dots button{width:11px;height:11px;border-radius:50%;border:none;background:#cbd8d0;cursor:pointer;transition:all .3s;padding:0}.dots button.on{width:30px;border-radius:999px;background:var(--c)}
+details{background:#fff;border:1px solid var(--soft);border-radius:20px;padding:16px 22px;margin:12px 0}
+summary{font-weight:800;color:var(--c);cursor:pointer;font-size:18px}
+footer{text-align:center;color:var(--muted);padding:26px 20px 40px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="blob b1"></div><div class="blob b2"></div>
+<div class="topbar"><a href="https://ghidan1.github.io/apps/" data-en="‹ All apps">كل التطبيقات ›</a><button class="lang" id="langBtn">🌐 English</button></div>
+<img src="icon.png" alt="شارِك">
+<h1 data-en="Sharek">شارِك</h1>
+<p data-en="Share files phone-to-phone and to laptop without internet">مشاركة ملفات من موبايل لموبايل ولابتوب من غير إنترنت</p>
+<a class="dl" href="https://github.com/Ghidan1/sharek/releases/download/v1.0.0/app-debug.apk" data-en="⬇ Download free">⬇ تحميل مجانًا</a>
+</header>
+<main>
+<div class="carousel" id="carousel"><div class="track" id="track"></div></div>
+<div class="dots" id="dots"></div>
+<details><summary data-en="Install">التثبيت</summary>
+<p data-en="Download the APK, open it, and allow installation from your browser if Android asks. Play Protect may warn because the app is outside Google Play; choose Install anyway if you trust this page.">نزّل ملف APK وافتحه، واسمح بالتثبيت من المتصفح لو أندرويد طلب. ممكن Play Protect يحذرك لأن التطبيق بره Google Play، اختار التثبيت على أي حال لو واثق في الصفحة دي.</p></details>
+<details><summary data-en="Privacy">سياسة الخصوصية</summary>
+<p data-en="Your data stays on your phone. No account, no ads, no selling data, no tracking.">بياناتك بتفضل على موبايلك. مفيش حساب، مفيش إعلانات، مفيش بيع بيانات، مفيش تتبع.</p></details>
+<details><summary data-en="Terms">شروط الاستخدام</summary>
+<p data-en="Free to use as-is. Use it at your own responsibility and keep your own backups of anything important.">مجاني للاستخدام كما هو. استخدمه على مسؤوليتك وخلي عندك نسخ احتياطية من أي حاجة مهمة.</p></details>
+</main>
+<footer><span data-en="© 2026 Ahmed Ghidan · All rights reserved">© 2026 أحمد غيضان · جميع الحقوق محفوظة</span></footer>
+<script>
+const CARDS={ar:[["📱 موبايل لموبايل", "امسح QR أو اكتب كود الجلسة وابعت أي ملف على نفس الواي فاي أو الهوت سبوت، من غير كابل ومن غير إنترنت."], ["💻 موبايل للابتوب", "افتح صفحة في متصفح اللابتوب ونزّل أو ارفع ملفات، من غير ما تثبت أي حاجة على الويندوز."], ["✅ تأكيد قبل الاستلام", "مفيش ملف بيوصلك من غير ما توافق، مع سرعة النقل والوقت المتبقي وسجل للتحويلات."], ["🔒 على شبكتك بس", "الملفات بتتنقل جوه شبكتك المحلية ومش بتطلع على أي سيرفر."]],en:[["📱 Phone to phone", "Scan a QR or type a session code and send any file on the same Wi-Fi or hotspot, no cable, no internet."], ["💻 Phone to laptop", "Open a page in your laptop browser to download or upload files, nothing to install on Windows."], ["✅ Confirm before receiving", "No file arrives without your approval, with transfer speed, ETA and history."], ["🔒 Your network only", "Files move inside your local network and never touch a server."]]};
+let lang='ar',idx=0,timer=null,touching=false;
+const track=document.getElementById('track'),dots=document.getElementById('dots');
+function render(){track.innerHTML=CARDS[lang].map(c=>`<div class="slide"><div class="card"><h2>${c[0]}</h2><p>${c[1]}</p></div></div>`).join('');dots.innerHTML=CARDS[lang].map((_,i)=>`<button aria-label="${i+1}"></button>`).join('');[...dots.children].forEach((d,i)=>d.onclick=()=>go(i));go(idx)}
+function go(i){idx=(i+CARDS[lang].length)%CARDS[lang].length;track.style.transform=`translateX(${lang==='ar'?idx*100:-idx*100}%)`;[...dots.children].forEach((d,j)=>d.className=j===idx?'on':'')}
+function play(){clearInterval(timer);timer=setInterval(()=>{const r=document.getElementById('carousel').getBoundingClientRect();if(!touching&&r.bottom>0&&r.top<innerHeight)go(idx+1)},3500)}
+const car=document.getElementById('carousel');let sx=null;
+car.addEventListener('pointerdown',e=>{touching=true;sx=e.clientX});
+car.addEventListener('pointerup',e=>{touching=false;if(sx!==null&&Math.abs(e.clientX-sx)>45)go(idx+((e.clientX-sx<0)===(lang==='ar')?1:-1));sx=null});
+car.addEventListener('pointercancel',()=>{touching=false;sx=null});
+document.querySelectorAll('[data-en]').forEach(el=>el.dataset.ar=el.innerHTML);
+const langBtn=document.getElementById('langBtn');
+langBtn.onclick=()=>{lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';langBtn.textContent=lang==='ar'?'🌐 English':'🌐 العربية';document.querySelectorAll('[data-en]').forEach(el=>el.innerHTML=lang==='en'?el.dataset.en:el.dataset.ar);render()};
+render();play();
+</script></body></html>
