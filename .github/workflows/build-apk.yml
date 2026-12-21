@@ -43,11 +43,14 @@ jobs:
           "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --verbose "$APK" | head -5
           sha256sum "$APK"
 
+      - name: Name APK after the app
+        run: cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/Sharek.apk
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: sharek-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/Sharek.apk
           if-no-files-found: error
 
       - name: Publish release v1.0.0
@@ -65,5 +68,5 @@ jobs:
             - كل جلسة بكود سري في QR. لازم الجهازين على نفس الواي فاي أو هوت سبوت الموبايل.
             - عربي وإنجليزي، من غير حسابات ولا إعلانات.
           files: |
-            app/build/outputs/apk/debug/app-debug.apk
+            app/build/outputs/apk/debug/Sharek.apk
           fail_on_unmatched_files: true
